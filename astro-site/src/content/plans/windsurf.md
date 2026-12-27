@@ -1,53 +1,48 @@
 ---
-title: "Windsurf"
-price: "$0-200/mo"
-models: "Claude, GPT, Gemini, xAI + SWE-2 proprietary (via Devin Desktop)"
-quota: "Free limited; Pro $20/mo daily+weekly quota; Max $200/mo larger weekly quota"
-website: "https://windsurf.com/pricing"
-bestFor: "Solo and team IDE users wanting Cascade agent with quotas"
+title: "Windsurf (Devin Desktop)"
+price: "$20/mo"
+models: "Claude, GPT, Gemini, SpaceXAI frontier models + SWE-2 / SWE-2.1 / SWE-2 Flash proprietary"
+quota: "Free $0; Pro $20/mo (daily + weekly quota); Max $200/mo (weekly quota); Teams $80/mo flat (up to 100 members)"
+website: "https://devin.ai/pricing"
+bestFor: "Solo and team IDE users wanting agent assistants with quotas"
 type: "Freemium"
 priceRange: "Premium"
 quotaModel: "Mixed"
 bestForTags: ["solo", "team", "ide", "agent"]
 modelAccess: "Multi-model"
-flags: ["multimodal", "student-discount"]
-updated: "2026-11-13"
+flags: ["multimodal"]
+updated: "2026-12-26"
 ---
 
-# Windsurf
+# Windsurf (Devin Desktop)
 
+**Website:** [devin.ai/pricing](https://devin.ai/pricing) | **Docs:** [Devin Desktop Models](https://docs.devin.ai/desktop/models)
 
-**Website:** [windsurf.com/pricing](https://windsurf.com/pricing)
-
-AI-native IDE (VS Code fork) with Cascade agent. Uses daily + weekly quota windows (no credits since March 2026).
-
-> Windsurf rebranded to Devin Desktop (Cognition) June 2026 — windsurf.com redirects to devin.ai. Cascade replaced by Devin Local (Sept 2026).
+AI-native IDE now part of Cognition's Devin Desktop; windsurf.com redirects to devin.ai. Uses daily + weekly quota windows with extra usage at API pricing.
 
 ### Models
 
 | Category | Models |
 |----------|--------|
-| **Premium Plus** | Claude Opus 4.6/4.8/5, GPT-5.4, GPT-5.3-Codex |
-| **Premium** | Claude Sonnet 4.6, GPT-5.2, Gemini 3.1 Pro |
-| **Lightweight** | Claude Haiku, GPT-5.4 mini, Flash models |
-| **Proprietary** | SWE-2 (successor to SWE-1.7/1.5) |
+| **Proprietary (Cognition)** | SWE-2.1 (Low/Medium/High/XHigh/Max), SWE-2, SWE-2 Flash, Fusion, swe-grep, swe-check |
+| **Frontier partners** | Claude (Anthropic), OpenAI GPT, Gemini, SpaceXAI xAI |
+| **Free SWE models** | SWE-2, SWE-2.1 and SWE-2 Flash are free with no end date in Devin Desktop and Devin CLI on Pro, Max and Teams (not Devin cloud sessions) |
 
 ### Plans
 
-| Tier | Price | Fast Requests/Day | Notes |
-|------|-------|-------------------|-------|
-| **Free** | $0 | Limited | Unlimited Tab, unlimited slow requests |
-| **Pro** | $20/mo (~$17/yr) | Premium Plus 7–27, Premium 8–101, Lightweight 47–190/day | Standard quota |
-| **Max** | $200/mo (~$167/yr) | Premium Plus 42–170, Premium 47–631, Lightweight 291–1,190/day | Parallel agents, cloud agents, no daily cap on weekly pool |
-| **Teams** | $80 base + $40/dev seat/mo | Standard per seat | Centralized billing, BugBot |
-| **Enterprise** | Custom | Custom | RBAC, SSO/SCIM, audit logs |
+| Tier | Price | Usage | Notes |
+|------|-------|-------|-------|
+| **Free** | $0 | Light quota, limited models | Unlimited inline edits and Tab completions, Devin Bots |
+| **Pro** | $20/mo | Daily + weekly quota | Full model availability, cloud agents (Devin Cloud), free SWE models, extra usage at API pricing, 2 concurrent Free-mode sessions |
+| **Max** | $200/mo | Weekly quota, significantly higher | Everything in Pro plus 4 concurrent Free-mode sessions, higher quotas |
+| **Teams** | $80/mo flat | Shared on-demand credits for up to 100 members | 2 concurrent Free-mode sessions per user, SAML/OIDC SSO, cost controls with 3 usage tiers, centralized billing |
+| **Enterprise** | Custom | Custom | SCIM, RBAC, VPC deployment, dedicated support, Enterprise accounts |
+| **Free with ChatGPT** | $0 | $200 Devin Cloud credit for 30 days | Requires connected GitHub + ChatGPT plan; redeem by Jan 3, 2027 |
 
 ### Key Features
-- **Daily + weekly quotas** refresh automatically (no more credit pool)
-- **"Fast requests"** = top-tier models; **"slow requests"** = lightweight (unlimited but rate-limited)
-- **SWE-2** proprietary model included
-- **Cloud agents** for background development
-- **BYOK supported** — bypass quota entirely, pay API directly
-- **Parallel agents** on Max tier
-
----
+- **Daily + weekly quotas** refresh automatically (no credit pool)
+- **SWE-2 family** free in Devin Desktop/CLI on paid plans
+- **Devin Cloud agents** and Devin Bots
+- **Use your ChatGPT plan** with Devin
+- **Extra usage at API pricing** on Pro/Max; Teams uses shared on-demand credits
+- **DeepWiki, Devin API, Ask Devin** on higher tiers

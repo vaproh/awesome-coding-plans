@@ -1,201 +1,172 @@
 # Awesome Coding Plans
 
-> A curated comparison of AI coding subscriptions and token plans — what models you get, how much it costs, and which tools are supported.
+> **Find your next coding stack.**
+> A living, open-source comparison of AI coding subscriptions, token plans, and agent
+> platforms — price, models, quotas, and fine print in one place.
 
-🌐 **Website:** [awesome-coding-plans.netlify.app](https://awesome-coding-plans.netlify.app)
+[![Site](https://img.shields.io/badge/site-live-111111?style=flat-square)][site]
+[![Plans](https://img.shields.io/badge/plans-33-bdbdbd?style=flat-square)](plans.md)
+![Updated](https://img.shields.io/badge/updated-Dec_27_2026-555555?style=flat-square)
+[![License](https://img.shields.io/badge/license-MIT-333333?style=flat-square)](LICENSE)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/3fec95af-0feb-49b4-b424-f2a98b4d2586/deploy-status)][deploys]
 
-![Plans](https://img.shields.io/badge/plans-33-blue)
-![Last Updated](https://img.shields.io/badge/updated-November%2013%2C%202026-green)
-![License](https://img.shields.io/badge/license-MIT-yellow)
-[![Netlify Status](https://api.netlify.com/api/v1/badges/3fec95af-0feb-49b4-b424-f2a98b4d2586/deploy-status)](https://app.netlify.com/projects/awesome-coding-plans/deploys)
+**Explore:** [Live site][site] · [All plan files](plans.md) · [Choosing guide][guide] ·
+[Student discounts](plans/student-discounts-freebies.md) · [Changelog][changelog] · [Contribute](CONTRIBUTING.md)
 
-Every plan source includes machine-readable metadata for `Free`, `Paid`, or `Freemium` status, price band, quota model, model access, best-for tags, and flags such as BYOK, offline, multimodal, and student discounts. The [website](https://awesome-coding-plans.netlify.app) uses the same metadata for filtering.
-
----
-
-## All Plans
-
-| Plan | Price | Models | Quota Model | Best For |
-|------|-------|--------|-------------|----------|
-| [Antigravity](plans/antigravity.md) | Free | Gemini 3, Claude, GPT-OSS | 5h + weekly | Agentic IDE |
-| [NVIDIA NIM](plans/nvidia-nim.md) | Free | Nemotron, DeepSeek | Rate-limited | Free open models |
-| [OpenRouter](plans/openrouter.md) | Free / PAYG | 600+ models | 50 req/day free | Multi-model gateway |
-| [Chutes](plans/chutes.md) | PAYG | 13+ open | Per-token, no subscription | Cheapest PAYG |
-| [MiMo](plans/mimo-token-plan.md) | $6/mo | 6 MiMo | 4.1B Credits/mo | No weekly/5h caps |
-| [Qwen](plans/qwen-token-plan.md) | ~$6/mo | Qwen3.8, DeepSeek V4, GLM | 20,000 credits/mo | Multi-model |
-| [Step](plans/step-plan.md) | $6.99/mo | Step 5, 3.7/3.5, audio | 400M Credits | Multimodal |
-| [Kimi Code](plans/kimi-code.md) | Free / ¥49 | K3.1 Pro, K3 | 5h rolling (new members) | K3 flagship |
-| [GitHub Copilot](plans/github-copilot.md) | $10/mo | 30+ models | $15 credits | Most models |
-| [Amazon Q Developer](plans/amazon-q-developer.md) | Free / $19/mo | Claude via AWS | 50 agentic req/mo free | AWS IDE + CLI |
-| [Gemini Code Assist](plans/gemini-code-assist.md) | $19/mo | Gemini 3.x family | 1,500 agent req/day | Sunsetting (Antigravity) |
-| [Cline Pass](plans/cline-pass.md) | $9.99/mo | 15 open | 2-5x rate limits | Cline users |
-| [OpenCode Go](plans/opencode-go.md) | $10/mo | 32 models | $10 Go, $40 Go Plus, per-model caps | Best value |
-| [Perch](plans/perch-ai.md) | $10/mo | 15+ models | Up to $150 usage | Smart routing, BYOK |
-| [Trae Pro](plans/trae-pro.md) | $20/mo | Multi-model | $20 + Bonus | SOLO mode |
-| [NanoGPT](plans/nanogpt.md) | $12/mo | 4+ flagship | Weekly token limits | 1000+ via PAYGO |
-| [Mistral Vibe](plans/mistral-vibe.md) | $14.99/mo | Medium 3.5, Devstral 2, Codestral | 100 sessions/day | European AI |
-| [Kilo Code](plans/kilo-pass.md) | Free / $15/mo | Any model | Teams $15/mo | Open-source, BYOK |
-| [GLM Coding Plan](plans/glm-coding-plan.md) | $18/mo | GLM-5.3, 5.3-Flash | 2K/5h + 10K/wk | GLM flagship |
-| [Claude](plans/claude-plans.md) | $17-20/mo | Opus/Sonnet/Haiku 5.5, Fable 5.2 | 5x Max, 10x Ultra | Frontier quality |
-| [Standard Compute](plans/standard-compute.md) | $19/mo | All frontiers + open | Flat monthly budget | No 5h/weekly windows |
-| [Command Code](plans/command-code-ai.md) | $1-200/mo | 30+ models | Credits + deals | taste-1, free models |
-| [Ollama Pro](plans/ollama-pro.md) | $20/mo | Open models | $60/mo usage | Local + cloud hybrid |
-| [Codex](plans/openai-codex-plans.md) | $8-500/mo | GPT-6, GPT-5.6 | Tiered | OpenAI ecosystem |
-| [Cursor](plans/cursor.md) | $8-200/mo | Cursor Agent + Grok; 3rd-party at list price | Weekly pooled allowance | AI-native IDE |
-| [Windsurf](plans/windsurf.md) | $20/mo | Claude, GPT, Gemini, SWE-1.7 | Daily/weekly quota | Devin Desktop agent |
-| [Factory Droid](plans/factory-droid.md) | Free / $20/mo | Multi-model | Standard rate limits | Autonomous agent |
-| [Qoder Pro](plans/qoder-pro.md) | $10-200/mo | Agentic | 1,000-20,000 credits | Alibaba Cloud |
-| [Replit Agent](plans/replit-agent.md) | Free / $20/mo | Frontier via credits | $20/mo credits | Build apps from prompts |
-| [MiniMax](plans/minimax-token-plan.md) | $22-132/mo | M3.1 Flash, H3 video | M Plan for new subs | Multimodal |
-| [Synthetic](plans/synthetic.md) | $9-90/mo | 16 open | Weekly credits, Fast/Infinite modes | Privacy |
-| [Fireworks Fire Pass](plans/fireworks-fire-pass.md) | Closed to new subs | Kimi K3 Fast | Was flat-rate | Existing passes active |
-| [Augment Code](plans/augment-code.md) | $100/mo | Context engine | $100/mo included | Large codebases |
-
----
-
-## Table of Contents
-
-- [All Plans](#all-plans)
-- [Quick Overview](#quick-overview)
-- [Best Picks](#best-picks)
-- [Plans Under $10](#plans-under-10)
-- [Plans Under $20](#plans-under-20)
-- [Student Discounts & Freebies](#student-discounts--freebies)
-- [Contributing](CONTRIBUTING.md)
-- [License](#license)
-
----
-
-## Quick Overview
-
-### Free Tiers
-
-| Plan | Price | Models | Best For |
-|------|-------|--------|----------|
-| [Kimi Code](plans/kimi-code.md) | Free | K2.7 Code | Free coding agent |
-| [NVIDIA NIM](plans/nvidia-nim.md) | Free | Nemotron, DeepSeek | Free open models |
-| [OpenRouter](plans/openrouter.md) | Free | 50 req/day | Testing multi-model |
-| [Antigravity](plans/antigravity.md) | Free | Gemini 3, Claude, GPT-OSS | Agentic IDE |
-
-### Budget Plans (Under $10)
-
-| Plan | Price | Models | Best For |
-|------|-------|--------|----------|
-| [Chutes](plans/chutes.md) | PAYG | 13+ open | Cheapest PAYG |
-| [MiMo](plans/mimo-token-plan.md) | $6/mo | 6 models | No weekly/5h caps |
-| [Qwen](plans/qwen-token-plan.md) | ~$6/mo | 5+ models | Multi-model |
-| [Step](plans/step-plan.md) | $6.99/mo | 4+ models | Multimodal |
-| [Cline Pass](plans/cline-pass.md) | $9.99/mo | 15 models | Cline users |
-
-### Mid-Range ($10-$20)
-
-| Plan | Price | Models | Best For |
-|------|-------|--------|----------|
-| [GitHub Copilot](plans/github-copilot.md) | $10/mo | 30+ models | Most models |
-| [Perch](plans/perch-ai.md) | $10/mo | 15+ models | Smart routing |
-| [OpenCode Go](plans/opencode-go.md) | $10/mo | 32 models | Best overall value |
-| [Trae Pro](plans/trae-pro.md) | $20/mo | Multi-model | SOLO mode, unlimited autocomplete |
-| [NanoGPT](plans/nanogpt.md) | $12/mo | 4+ models | 1000+ via PAYGO |
-| [Kimi Code](plans/kimi-code.md) | ¥49 (~$7) | K3 (256K) | K3 flagship access |
-| [Mistral](plans/mistral-vibe.md) | $14.99/mo | 7 models | European, open weights |
-| [Kilo Code](plans/kilo-pass.md) | Free (Teams $15/mo) | Any model | Open-source, BYOK |
-| [GLM](plans/glm-coding-plan.md) | $18/mo | 2 models | GLM-5.3 flagship |
-| [Standard Compute](plans/standard-compute.md) | $19/mo | All frontiers | No 5h/weekly windows |
-| [Claude](plans/claude-plans.md) | $17-20/mo | 4 models | Frontier quality |
-
-### Premium Plans ($20+)
-
-| Plan | Price | Models | Best For |
-|------|-------|--------|----------|
-| [Command Code](plans/command-code-ai.md) | $1-200/mo | 30+ models | taste-1, free models |
-| [Ollama Pro](plans/ollama-pro.md) | $20/mo | Open models | Local + cloud |
-| [Codex](plans/openai-codex-plans.md) | $8-500/mo | Tiered | OpenAI ecosystem |
-| [Cursor](plans/cursor.md) | $8-200/mo | Cursor Agent + Grok | AI-native IDE |
-| [Windsurf](plans/windsurf.md) | $20/mo | Multi-model | Cascade agent |
-| [Factory Droid](plans/factory-droid.md) | Free / $20/mo | Multi-model | Autonomous agent |
-| [Qoder Pro](plans/qoder-pro.md) | $10-200/mo | Agentic | Alibaba Cloud |
-| [MiniMax](plans/minimax-token-plan.md) | $22-132/mo | M3.1 Flash, H3 video | M Plan for new subs | Multimodal |
-| [Synthetic](plans/synthetic.md) | $9-90/mo | 16 models | Privacy |
-| [Augment Code](plans/augment-code.md) | $100/mo | Context engine | Large codebases, up to 50 seats |
+Every plan is tracked in a single Markdown file with structured metadata: availability
+(`Free`, `Paid`, or `Freemium`), price band, quota model, model access, best-for tags, and flags such as
+BYOK, offline, multimodal, and student discounts. The same data powers the [filterable website][site],
+comparison views, and the machine-readable [`plans.json`][plans-json].
 
 ---
 
 ## Best Picks
 
-| Category | Winner | Price |
-|----------|--------|-------|
-| **Cheapest** | MiMo Lite / Qwen Lite | $6/mo |
-| **Best Value** | OpenCode Go | $10/mo |
-| **Best Price/Quality** | GLM Lite | $18/mo |
-| **Most Models** | GitHub Copilot Pro | $10/mo |
-| **Best for Open Models** | Perch Pro | $10/mo |
-| **Best for Heavy Use** | Standard Compute | $19/mo |
-| **Best for Students** | GitHub Copilot Student | Free |
-| **Best Free Tier** | Kimi Code (Adagio) | Free |
-| **Best IDE** | Cursor Premium | $30/mo |
-| **Best Multimodal** | MiniMax Build | $132/mo |
-| **Best for Privacy** | Synthetic | $30/mo |
-| **Best Agent Platform** | Kimi Allegro | ¥699/mo |
+> A shortlist for common jobs — see the full catalog below for every plan and tier.
+
+| Category | Our pick | From | Why it stands out |
+|----------|----------|------|-------------------|
+| **Cheapest** | [MiMo Lite](plans/mimo-token-plan.md) / [Qwen Lite](plans/qwen-token-plan.md) | $6/mo | The lowest entry ticket for a real coding subscription |
+| **Best value** | [OpenCode Go](plans/opencode-go.md) | $10/mo | 34 models, generous limits, and one key for your CLI |
+| **Best price/quality** | [GLM Lite](plans/glm-coding-plan.md) | $18/mo | GLM-5.4 flagship access with clear 5-hour and weekly caps |
+| **Most models** | [GitHub Copilot Pro](plans/github-copilot.md) | $10/mo | The broadest model catalog in one familiar subscription |
+| **Best for open models** | [Perch Pro](plans/perch-ai.md) | $10/mo | Smart routing across open and frontier models, plus BYOK |
+| **Best for heavy use** | [Standard Compute](plans/standard-compute.md) | $19/mo | One fixed compute budget, with no session windows |
+| **Best for students** | [GitHub Copilot Student](plans/student-discounts-freebies.md) | Free | Verified students get Copilot at no cost |
+| **Best free tier** | [Antigravity](plans/antigravity.md) | Free | Agent-first IDE with weekly free quota and Gemini 4 access |
+| **Best IDE** | [Grok Build Plus](plans/cursor.md) | $8/mo | Formerly Cursor; a full AI-native IDE and agent for a low entry price |
+| **Best multimodal** | [MiniMax M Plan Go](plans/minimax-token-plan.md) | $22/mo | Language, image, video, and speech models in one plan |
+| **Best for privacy** | [Synthetic](plans/synthetic.md) | $30/mo | Flat-fee open-weight access on private infrastructure |
+| **Best agent platform** | [Kimi Max](plans/kimi-code.md) | ¥699/mo | Parallel agents, Goal Mode, Kimi Claw, and flagship K3 models |
 
 ---
 
-## Plans Under $10
+## Catalog
 
-| Plan | Price | Models | Quota | Best For |
-|------|-------|--------|-------|----------|
-| [Chutes](plans/chutes.md) | PAYG | 13+ open | Per-token, no minimum | Cheapest sub |
-| [MiMo Lite](plans/mimo-token-plan.md) | $6 | 6 MiMo | 4.1B Credits/mo | No weekly/5h caps |
-| [Qwen Lite](plans/qwen-token-plan.md) | $6 | Qwen3.8, DeepSeek V4, GLM | 20,000 credits/mo | Multi-model |
-| [Step Mini](plans/step-plan.md) | $6.99 | Step 5, 3.7/3.5 Flash, audio | 400M Credits | Multimodal |
-| [Cline Pass](plans/cline-pass.md) | $9.99 | 15 open models | 2-5x rate limits | Cline users |
+> All **33 plans**, alphabetically. Each link opens the deep dive with models, tiers, quotas, and caveats.
 
----
+| Plan | Price | Models | Quota model | Best for |
+|------|-------|--------|-------------|----------|
+| [Amazon Q Developer](plans/amazon-q-developer.md) | Free / $19/mo | Claude via AWS | 50 req/mo free; 10K inference req/mo Pro | AWS IDE + CLI |
+| [Antigravity](plans/antigravity.md) | Free | Gemini 4, Claude 5.5 | Weekly free quota; AI Pro $19.99 / Ultra from $99.99 | Agentic IDE |
+| [Augment Code](plans/augment-code.md) | $20-100/mo | Frontier via Context Engine | $20/$100 usage, 50 seats | Context engine for teams |
+| [Chutes](plans/chutes.md) | PAYG | Rotating open weights | Pay-as-you-go only; monthly plans retired | Cheapest PAYG |
+| [Claude Plans](plans/claude-plans.md) | $17-200/mo | Opus 5.6, Sonnet 5.6, Haiku 5.5 | Pro 1x; Max $100 / Ultra $200 | Frontier quality |
+| [Cline Pass](plans/cline-pass.md) | $9.99/mo | 14 open models | 2-5x rate limits | Cline users (ends Jan 15, 2027) |
+| [Command Code AI](plans/command-code-ai.md) | $1-200/mo | 45+ models incl. taste-1 | Credits + rolling 5h/weekly limits | Style-learning model |
+| [Factory Droid](plans/factory-droid.md) | $20-200/mo | Multi-model | Rolling 5h/7d/30d limits | Autonomous agent |
+| [Fireworks Fire Pass](plans/fireworks-fire-pass.md) | Closed to new subs | Kimi K3 Fast | Existing passes active | Existing Fire Pass holders |
+| [Gemini Code Assist](plans/gemini-code-assist.md) | $19-$45/mo | Gemini family | Sales ended Oct 9, 2026 | Existing subscribers |
+| [GitHub Copilot](plans/github-copilot.md) | $10-100/mo | Claude, GPT, Gemini, Grok, Kimi | 1,500 AI Credits at Pro | Broadest model catalog |
+| [GLM Coding Plan](plans/glm-coding-plan.md) | $18-168/mo | GLM-5.4, 5.3, 5.3-Flash | 2K/5h + 10K/wk at Lite | Flagship GLM at low price |
+| [Grok Build (formerly Cursor)](plans/cursor.md) | $8-200/mo | Grok 4.7, Composer 2.5 | The X Subscription weekly pool | AI-native IDE / agent |
+| [Kilo Code](plans/kilo-pass.md) | Free / $15 Teams | 500+ models | Gateway, BYOK, or Kilo Pass $19-$199 | Open-source + BYOK |
+| [Kimi Code](plans/kimi-code.md) | ¥99-1,399/mo | K3.1 Pro, K3.2 Flash | 5h + monthly shared credits | Kimi flagship + agents |
+| [MiMo Token Plan](plans/mimo-token-plan.md) | $6-100/mo | MiMo V2.6 family | 4.1B credits/mo at Lite | No weekly/5h caps |
+| [MiniMax M Plan](plans/minimax-token-plan.md) | $22-200/mo | M4, M3.1 Flash, H3, DeepSeek | 5h + weekly (Scale weekly only) | Multimodal work |
+| [Mistral Vibe](plans/mistral-vibe.md) | Free / $14.99-74.99/mo | Mistral 5, Large 4, Devstral | Pro / Max usage tiers | European AI |
+| [NanoGPT](plans/nanogpt.md) | $12/mo | Open models + 1,000+ PAYG | 60M input tokens/wk | Budget API access |
+| [NVIDIA NIM](plans/nvidia-nim.md) | Free | Kimi K3.1 Pro, GLM-5.3 Flash, Step 5 | 40 rpm | Free open models |
+| [Ollama Pro](plans/ollama-pro.md) | $20-100/mo | Open models | $60/mo credits at Pro | Local + cloud hybrid |
+| [OpenAI Codex](plans/openai-codex-plans.md) | $8-500/mo | GPT-6.3 Astra, GPT-6.2 Sol | Shared ChatGPT weekly allowance | OpenAI ecosystem |
+| [OpenCode Go](plans/opencode-go.md) | $10-40/mo | 34 models | Per-model monthly caps | Best overall value |
+| [OpenRouter](plans/openrouter.md) | Free / PAYG | 700+ models | 50 req/day free | Multi-model gateway |
+| [Perch AI](plans/perch-ai.md) | Free / $10-30/mo | Gemini 4, Claude 5.6, GPT-6 | Up to $150 (Pro) / $450 (Ultra) usage | Smart routing + BYOK |
+| [Qoder Pro](plans/qoder-pro.md) | $10-200/mo | Qwen, Kimi, GLM, DeepSeek | 1K-20K credits/mo | Alibaba Cloud agent |
+| [Qwen Token Plan](plans/qwen-token-plan.md) | $6-43/mo | Qwen4, DeepSeek, GLM | 20K-200K credits/mo | Multi-model value |
+| [Replit Agent](plans/replit-agent.md) | $20-100/mo | Frontier via credits | $20/$100 monthly credits | Build apps from prompts |
+| [Standard Compute](plans/standard-compute.md) | $19-2,499/mo | GPT-6, Claude 5.6, Gemini, open | Fixed compute budget; no session windows | No window limits |
+| [Step Plan](plans/step-plan.md) | $13.99-59/mo | Step 5, 3.7/3.5 Flash, audio | 1.6B+ credits/mo | Multimodal |
+| [Synthetic](plans/synthetic.md) | $9-300/mo | 9 open models | Weekly credits; 1 reset/mo | Privacy |
+| [Trae](plans/trae-pro.md) | $0-200/mo | GPT-6/5.6, GLM, DeepSeek, Kimi | Free / Pro $20 / Pro+ $60 / Ultra $200 | AI-native IDE |
+| [Windsurf (Devin Desktop)](plans/windsurf.md) | Free / $20-200/mo | Claude, GPT, Gemini, SWE-2 | Daily/weekly quota; Teams $80 | Devin Desktop agent |
 
-## Plans Under $20
-
-| Plan | Price | Models | Quota | Best For |
-|------|-------|--------|-------|----------|
-| [GitHub Copilot](plans/github-copilot.md) | $10 | 30+ models | $15 credits | Most models |
-| [Perch Pro](plans/perch-ai.md) | $10 | 15+ models | Up to $150 usage | Smart routing |
-| [OpenCode Go](plans/opencode-go.md) | $10 | 32 models | $10 Go, $40 Go Plus, per-model caps | Best value |
-| [Trae Pro](plans/trae-pro.md) | $20 | Multi-model | $20 + Bonus | SOLO mode, unlimited autocomplete |
-| [NanoGPT](plans/nanogpt.md) | $12 | 4+ models | Weekly token limits | 1000+ via PAYGO |
-| [Kimi Moderato](plans/kimi-code.md) | ~$14 | K3.1 Pro, K3 (256K) | 60 agent credits | K3 flagship access |
-| [Mistral Pro](plans/mistral-vibe.md) | $14.99 | Medium 3.5, Devstral 2, Codestral | Higher ceilings | European AI |
-| [Kilo Code](plans/kilo-pass.md) | Free | Any model | Teams $15/mo | Open-source, BYOK |
-| [Claude Pro](plans/claude-plans.md) | $17-20 | Opus/Sonnet/Haiku 5.5 | 5x Max, 10x Ultra | Frontier quality |
-| [GLM Lite](plans/glm-coding-plan.md) | $18 | GLM-5.3, 5.3-Flash | 2K/5h + 10K/wk | Flagship at low price |
-| [Standard Compute](plans/standard-compute.md) | $19 | All frontiers + open | Flat budget | No windows ever |
+> **Worth knowing:** Cline Pass ends **January 15, 2027**. Chutes sells PAYG only now.
+> Gemini Code Assist is closed to new subscriptions. Fireworks Fire Pass is not accepting new subscribers.
+> Prices last verified **December 27, 2026**.
 
 ---
 
 ## Student Discounts & Freebies
 
-| Service | Student Price | Requires |
-|---------|--------------|----------|
-| **Claude for Education** | Free Pro | Partner university email |
-| **GitHub Copilot** | Free | Student verification |
-| **Google AI Plus** | Free 1 year | Eligible students |
-| **ChatGPT Plus** | Expired Oct 31, 2026 | Was free 4 months |
-| **Kiro** | Free 1 year | 11 partner universities |
-| **Perplexity** | $10/mo or free via referrals | Student email |
-| **Cursor** | ❌ Discontinued | Hobby plan free |
-| **Windsurf** | Free plan ($0) | No verification |
+| Service | Student price | What you need |
+|---------|---------------|---------------|
+| [Claude for Education](plans/student-discounts-freebies.md) | Free Pro | Partner university email |
+| [GitHub Copilot](plans/student-discounts-freebies.md) | Free | Student verification |
+| [Google AI Plus](plans/student-discounts-freebies.md) | Free for 1 year | Eligible students |
+| [ChatGPT Plus](plans/student-discounts-freebies.md) | Free 4 months (ended Oct 31, 2026) | US college student |
+| [Kiro](plans/student-discounts-freebies.md) | Free for 1 year | 11 partner universities |
+| [Perplexity](plans/student-discounts-freebies.md) | $10/mo or free via referrals | Student email |
+| [Grok Build (ex-Cursor)](plans/student-discounts-freebies.md) | Discontinued | Free plan available |
+| [Windsurf (Devin Desktop)](plans/student-discounts-freebies.md) | Free plan ($0) | No verification |
 
-See [detailed student section](plans/student-discounts-freebies.md) for eligibility, partner schools, and application links.
+Full eligibility details, partner schools, and application links are in
+[Student Discounts & Freebies](plans/student-discounts-freebies.md).
+
+---
+
+## Explore the Live Site
+
+The companion Astro site turns this catalog into a filterable, sortable reference:
+
+| Page | What it does |
+|------|--------------|
+| [Home][site] | Search plans, models, tools, and tags; filter by availability, price band, quota model, and model access |
+| [Comparison][comparison] | Side-by-side picks and full plan tables generated from the catalog |
+| [Guide][guide] | Four questions to narrow down the right subscription |
+| [By price][by-price] · [Model access][by-model-access] · [Tags][by-tag] · [Tools][tools] | Browse the catalog from different angles |
+| [Student discounts][student-page] | Every current student offer in one place |
+| [Changelog][changelog] | Verification passes and notable plan changes |
+| [`plans.json`][plans-json] | Machine-readable catalog for agents and integrations |
 
 ---
 
-## How to Contribute
+## Repository Map
 
-Spot a pricing change, new plan, or mistake? PRs welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+| Path | Purpose |
+|------|---------|
+| [`plans/*.md`](plans/) | Canonical plan deep-dives with YAML metadata and verification dates |
+| [`plans.md`](plans.md) | Full index of plan files by category |
+| [`astro-site/`](astro-site/) | Astro 6 static site, filtering, 33 plan pages, and `plans.json` |
+| [`astro-site/src/pages/`](astro-site/src/pages/) | Home, comparison, guide, student discounts, changelog, and browse views |
+| [`todo.md`](todo.md) | Verification notes and maintenance backlog |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to report prices, add plans, and submit PRs |
+
+### Local development
+
+```sh
+cd astro-site
+npm ci
+npm run dev      # local development server
+npm run check    # Astro type/content checks
+npm run build    # static site + 33 plan routes + plans.json
+```
 
 ---
+
+## Contributing
+
+Spotted a stale price, a missing plan, or a broken link? Open an issue or send a PR —
+see [CONTRIBUTING.md](CONTRIBUTING.md). The best updates include an official source link and a
+fresh `updated:` date on the plan file.
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT — see [LICENSE](LICENSE).
 
 ---
 
-*Last updated: November 13, 2026. Pricing and model availability may change. Always verify on official websites before subscribing.*
+*Last updated: December 27, 2026. Pricing and model availability change often — always
+confirm on the vendor's official page before subscribing.*
+
+[site]: https://awesome-coding-plans.netlify.app
+[deploys]: https://app.netlify.com/projects/awesome-coding-plans/deploys
+[guide]: https://awesome-coding-plans.netlify.app/guide/
+[changelog]: https://awesome-coding-plans.netlify.app/changelog/
+[comparison]: https://awesome-coding-plans.netlify.app/comparison/
+[by-price]: https://awesome-coding-plans.netlify.app/by-price/
+[by-model-access]: https://awesome-coding-plans.netlify.app/by-model-access/
+[by-tag]: https://awesome-coding-plans.netlify.app/by-tag/
+[tools]: https://awesome-coding-plans.netlify.app/tools/
+[student-page]: https://awesome-coding-plans.netlify.app/student-discounts/
+[plans-json]: https://awesome-coding-plans.netlify.app/plans.json

@@ -1,54 +1,50 @@
 ---
 title: "Standard Compute"
 price: "$19/mo"
-models: "Frontier + open via smart routing (Claude Opus/Sonnet 5.5, GPT-6 Astra/Luna, GPT-5.6 Sol, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax)"
-quota: "$19/$39/$89/$249 per mo individual, compute budget = price; Teams $0 platform; Enterprise $1,499/mo; Pro Plus $499 / Growth $999 / Scale $2,499 per key; stops at budget, no overage"
+models: "GPT-6.3 Astra/6.1 Sol, Claude Opus/Sonnet 5.6/5.5, Gemini 4, DeepSeek V4.1, Qwen, Kimi, GLM via smart routing"
+quota: "$19/$39/$89/$249/$499 per mo with equal compute budget; Growth $999, Scale $2,499; no 5h/weekly windows"
 website: "https://standardcompute.com/coding-subscription"
-bestFor: "Heavy agent users who want one fixed monthly bill across frontier and open models"
+bestFor: "Heavy users wanting flat-rate access to all frontier models"
 type: "Paid"
 priceRange: "Mid"
 quotaModel: "Credits"
 bestForTags: ["solo", "heavy", "agent", "api"]
 modelAccess: "Frontier"
 flags: ["open-source"]
-updated: "2026-11-13"
+updated: "2026-12-26"
 ---
 
-# Standard compute
-
+# Standard Compute
 
 **Website:** [standardcompute.com](https://standardcompute.com/coding-subscription)
 
-Flat-rate subscription with access to frontier and open models via smart routing. No 5-hour or weekly windows. Each plan has a fixed monthly compute budget in USD, and each request draws it down at the model's per-token rate; requests run at full speed until it is used, then stop until renewal or an upgrade.
+Flat-rate subscription with access to frontier and open models via smart routing. One fixed monthly compute budget per plan, spent at each model's token rate; no session windows.
 
-### Models (smart-routed)
+### Models (smart-routed or pinned)
 
 | Category | Models |
 |----------|--------|
-| **Frontier** | Claude Opus 5.5, Claude Sonnet 5.5, GPT-6 Astra, GPT-5.6 Sol, Gemini 3.1 Pro |
-| **Efficient** | GPT-6 Luna, Claude Haiku 5.5, Gemini 3.8 Flash, DeepSeek V4.1 Flash, GLM 5.3 Flash |
-| **Open** | GLM 5.3, Kimi K3, MiniMax M3, DeepSeek V4 Pro, Qwen 3.8 27B |
+| **Frontier** | GPT-6 family (GPT-6.3 Astra/6.1 Sol), Claude Opus/Sonnet 5.6/5.5, Gemini 4 |
+| **Open** | GLM, Kimi, MiniMax, DeepSeek V4.1, Qwen |
 
 ### Plans
 
 | Tier | Price | Compute Budget | Notes |
 |------|-------|----------------|-------|
-| **Starter** | $19/mo | $19/mo | Entry tier, one agent at a time, 1 API key |
-| **Economy** | $39/mo | $39/mo | Parallel agents |
-| **Standard** | $89/mo | $89/mo | Priority lane |
+| **Starter** | $19/mo | $19/mo | One agent at a time, 1 API key |
+| **Economy** | $39/mo | $39/mo | Parallel agents, shared execution pool |
+| **Standard** | $89/mo | $89/mo | Priority scheduling, higher-capacity pool |
 | **Pro** | $249/mo | $249/mo | Highest priority scheduling |
-| **Pro Plus** (per key) | $499/mo | $499/mo | Growth $999 and Scale $2,499 above it |
-| **Teams** | $0/mo platform | PAYG usage +7.5% | Unlimited people/keys; Enterprise features $199-$399/mo each |
-| **Enterprise** | $1,499/mo | PAYG usage +10% | All features, SSO/SAML, DPA, SLA, named contact |
+| **Pro Plus** | $499/mo | $499/mo | Business tier with pooled/team options |
+| **Growth** | $999/mo | $999/mo | Business tier |
+| **Scale** | $2,499/mo | $2,499/mo | Highest business tier |
+| **Enterprise** | $0 platform + per-key plans | Equal to chosen key plan | Company workspace, unlimited keys, SSO, audit log, region rules |
 
 ### Key Features
-- **Fixed monthly compute budget in USD** — each request is counted at the model's per-token rate; usage shown live in the dashboard
-- **No 5-hour windows, no weekly caps**
-- **Stops at budget, no overage** — requests return HTTP 402 until renewal or an upgrade; optional Pay as you go top-ups on Economy and above (smart pacing was retired on Oct 8, 2026)
-- **Smart routing** — the `standardcompute` model sends each step to the cheapest capable model, or pin an exact model
-- **OpenAI- and Anthropic-compatible API** — `https://api.stdcmpt.com/v1`; Claude Code via `/v1/messages`, Codex via `/v1/responses`, OpenCode via models.dev
-- **Opt-in Europe/US Compliance rules** per key, team or company
-- **7-day fair refund** — cancel in first week, pay only for compute used
-- **$0.25 trial compute** for eligible new accounts, no card needed
-
----
+- **Fixed monthly compute budget** — no 5-hour windows, no weekly caps; requests stop at 100% (HTTP 402) until renewal
+- **0% fee** — budget is spent at model token rates
+- **Smart routing** — picks an efficient or frontier model per request, or pin your own
+- **Frontier + open models** in one plan
+- **OpenAI-compatible endpoint** — OpenCode, Cline, Kilo, Pi, Aider, OpenClaw, Hermes; Claude Code via Anthropic Messages API
+- **Free starter credit** — test before paying
+- **EU / US data regions** available; Enterprise platform $0 with signed DPA and SSO

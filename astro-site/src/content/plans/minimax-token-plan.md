@@ -1,9 +1,9 @@
 ---
-title: "MiniMax Token Plan"
-price: "$22-$132/mo"
-models: "M3.1 Flash (text), H3 (video, Explore/Build), image and speech models"
-quota: "Token Plan legacy (existing subs only); M Plan $22-$132/mo or Go $220/yr, Explore $550/yr, Build $1,320/yr"
-website: "https://platform.minimax.io/subscribe/token-plan"
+title: "MiniMax M Plan"
+price: "$22/mo"
+models: "MiniMax M4, M3.1 Flash, DeepSeek V4.1 Flash, H3 Image, H3 Video (Explore+), speech"
+quota: "$22 Go / $55 Explore / $132 Build / $200 Scale per mo; 1x/3x/7.5x/11.5x Go usage; 5h + weekly (Scale weekly only)"
+website: "https://www.minimax.io/m-plan"
 bestFor: "Multimodal devs needing language, speech, and video AI"
 type: "Paid"
 priceRange: "Premium"
@@ -11,49 +11,39 @@ quotaModel: "Mixed"
 bestForTags: ["solo", "api", "multimodal", "heavy"]
 modelAccess: "Multi-model"
 flags: ["multimodal"]
-updated: "2026-11-13"
+updated: "2026-12-27"
 ---
 
-# Minimax token plan
+# MiniMax M Plan
 
+**Website:** [minimax.io/m-plan](https://www.minimax.io/m-plan) | **Docs:** [M Plan](https://platform.minimax.io/docs/m-plan/intro)
 
-**Website:** [platform.minimax.io](https://platform.minimax.io/subscribe/token-plan) | **Docs:** [Token Plan Docs](https://platform.minimax.io/docs/token-plan/intro)
-
-Full-spectrum AI subscription covering language, speech, video, and image models.
-
-> **Token Plan is closed to new purchases** — existing subscribers keep their price and benefits (upgrade path: Plus → M Plan Go/Explore/Build, Max → Explore/Build, Ultra → Build). New buyers go to the **M Plan**.
+MiniMax's individual subscription (which replaced the earlier Token Plan, now closed to new purchases) covering language, speech, video, and image models through MiniMax Code and API keys for coding agents. Existing Token Plan subscribers keep their benefits.
 
 ### Models
 
 | Model | Type | Notes |
 |-------|------|-------|
-| `M3.1 Flash` | Flagship language | Current text model (M3.1-Flash-Preview retired) |
-| `H3` | Video generation | Explore/Build only |
-| Image models | Image generation | Shared quota |
-| Speech models | TTS / ASR | Shared quota |
+| `M4` | Flagship language | 2.74T-parameter multimodal model, 1M context |
+| `M3.1 Flash` | Fast language | Included on all tiers |
+| `DeepSeek V4.1 Flash` | Third-party reasoning | Included on all tiers |
+| H3 Image / H3 Image Highspeed | Image generation | Highspeed on Explore+ |
+| H3 Video | Video generation | Explore, Build, Scale only |
+| Speech models | TTS / ASR | Included on all tiers |
 
-### Plans (M Plan)
+### Plans
 
-| Tier | Price | Relative Size | Notes |
-|------|-------|---------------|-------|
-| **Go** | $22/mo or $220/yr | Base | Entry tier, text + H3 Image, speech |
-| **Explore** | $55/mo or $550/yr | 3x Go | Mid tier, adds H3 video |
-| **Build** | $132/mo or $1,320/yr | 7.5x Go | Highest limits, H3 video |
-
-> Yearly prices billed annually (2 months free). Monthly prices $22 / $55 / $132. Launch offer (50% off first month) ended Oct 14, 2026. "Revamped M Plan" ships 2x tokens vs the old Token Plan.
-
-### Legacy Token Plan (existing subscribers only)
-
-| Tier | Price | Est. M3 Tokens/mo | Agents | Video Gen |
-|------|-------|-------------------|--------|-----------|
-| **Plus** | $22/mo | ~1.7B | 3-4 | — |
-| **Max** | $55/mo | ~5.1B | 4-5 | 3/day |
-| **Ultra** | $132/mo | ~12.5B | 6-7 | 5/day |
+| Tier | Monthly | Annual (monthly equiv.) | Usage vs Go | 5-Hour Limit | Video |
+|------|---------|-------------------------|-------------|--------------|-------|
+| **Go** | $22/mo | $18.33/mo | 1× | Yes | — |
+| **Explore** | $55/mo | $45.83/mo | 3× | Yes | H3 included |
+| **Build** | $132/mo | $110/mo | 7.5× | Yes | H3 included |
+| **Scale** | $200/mo | $167/mo | 11.5× | No — weekly only | H3 included |
 
 ### Key Features
-- **5-hour rolling + weekly quota windows**
-- **Text, image, speech share one quota**
+- **5-hour + weekly quota windows**; Scale has no 5-hour limit
+- On Go/Explore/Build, M4, DeepSeek V4.1 Flash, image and video models count only toward the weekly limit; other models consume both windows
 - **MiniMax Code Desktop/Web** included
-- **BYOK** — works with OpenClaw, Claude Code, Cline, OpenCode, Grok CLI, Hermes Agent, Kilo Code, Droid
-
----
+- **API key** works with Claude Code, Codex, Cursor, OpenCode, Cline and other tools
+- **Annual billing** = two months free (10 months' price; Go $220/yr, Explore $550/yr, Build $1,320/yr, Scale $2,000/yr)
+- **No rollover** — unused monthly quota expires each cycle

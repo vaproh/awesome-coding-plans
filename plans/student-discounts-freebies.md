@@ -32,7 +32,7 @@ Free Copilot for verified students. Sign-ups reopened June 17, 2026.
 | What You Get | Value |
 |-------------|-------|
 | Unlimited code completions | — |
-| 200 monthly AI credits for chat & agent | — |
+| Monthly AI credits allowance for chat & agent | — |
 | Auto model selection | — |
 | Upgrade path to Pro/Pro+ | — |
 
@@ -63,7 +63,7 @@ Free Copilot for verified students. Sign-ups reopened June 17, 2026.
 |-------|-------|---------|
 | **ChatGPT Plus free** | $80 value (4 x $20) | Was 4 months free for eligible US college students |
 
-**Eligibility (when active):** Full-time or part-time students at eligible US institutions. Claim by October 31, 2026 (SheerID verification, payment method may be required).
+**Eligibility:** Full-time or part-time students at eligible US institutions. The claim deadline was October 31, 2026; this offer has ended.
 
 ---
 
@@ -95,15 +95,15 @@ Arizona State, Cal Poly SLO, CSU Fullerton, Carnegie Mellon, Georgia Tech, Hampt
 
 ---
 
-### Cursor Student Discount
+### Grok Build (formerly Cursor) Student Discount
 
 **Status:** ❌ **Discontinued** (as of June 25, 2026).
 
-The old program gave 1 year free Cursor Pro via SheerID. Existing users keep their rate until expiry. Undergrads can get credits at campus events (starting Fall 2026). **Cursor Hobby** plan remains free for everyone.
+The old program gave 1 year free Cursor Pro via SheerID. Existing users keep their rate until expiry. **Grok Build Free** (formerly Cursor Hobby) remains free.
 
 ---
 
-### Windsurf for Students
+### Windsurf (Devin Desktop) for Students
 
 **Status:** No dedicated student discount currently. The standard **Free plan** ($0) is available to everyone.
 
@@ -116,12 +116,12 @@ The old program gave 1 year free Cursor Pro via SheerID. Existing users keep the
 | **Claude for Education** | Free Pro | Partner university email |
 | **GitHub Copilot** | Free | Student verification |
 | **Google AI Plus** | Free 1 year | Eligible students |
-| **ChatGPT Plus** | Free 4 months | US college student |
+| **ChatGPT Plus** | Free 4 months (ended Oct 31, 2026) | US college student |
 | **Kiro** | Free 1 year | 11 partner universities |
 | **Perplexity** | $10/mo or free via referrals | Student email |
-| **Cursor** | ❌ Discontinued | Hobby plan free |
-| **Windsurf** | Free plan ($0) | No verification |
+| **Grok Build (ex-Cursor)** | ❌ Discontinued | Free plan available |
+| **Windsurf (Devin Desktop)** | Free plan ($0) | No verification |
 
 ---
 
-*Last updated: November 13, 2026. Always verify on official websites before subscribing.*
+*Last updated: December 26, 2026. Always verify on official websites before subscribing.*

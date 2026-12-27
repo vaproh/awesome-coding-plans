@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Use `npm run build` to generate the production site in `dist/`, including the 30 static plan detail routes and `plans.json`.
+Use `npm run build` to generate the production site in `dist/`, including the 33 static plan detail routes and `plans.json`.
 
 ## Data Flow
 

@@ -1,56 +1,50 @@
 ---
 title: "Kimi Code"
-price: "Free / ¥49-699/mo"
-type: "Freemium"
+price: "¥99/mo"
+type: "Paid"
 priceRange: "Mid"
 quotaModel: "Mixed"
 bestForTags: ["solo", "agent", "cli", "heavy"]
 modelAccess: "Single"
 flags: ["multimodal"]
-updated: "2026-11-13"
+updated: "2026-12-26"
 website: "https://www.kimi.com/coding"
-models: "Kimi K3.1 Pro (3T-class), K3/K3-256K, kimi-for-coding (K2.8), highspeed variants"
-quota: "Free to Allegro CNY699/mo; K3 from CNY99, 1M ctx from CNY199; new members 5h rolling only, Extra Usage top-up"
+models: "Kimi K3.1 Pro, K3.2 Flash, K3, K2.7 Code Highspeed (legacy)"
+quota: "Plus ¥99/mo (annual ¥79); Pro ¥199 (¥159); Max ¥699 (¥559); Ultra ¥1,399 (¥1,119); 5h rolling + monthly shared credits, no weekly cap"
 bestFor: "Solo devs wanting Kimi K3 flagship with agent swarm"
 ---
 
-# Kimi code
+# Kimi Code
 
+**Website:** [kimi.com/coding](https://www.kimi.com/coding) | **Docs:** [Membership](https://www.kimi.com/code/docs/kimi-code/membership)
 
-**Website:** [kimi.com/coding](https://www.kimi.com/coding) | **Docs:** [Kimi Code Docs](https://www.kimi.com/code/docs/en/)
-
-Moonshot AI's coding subscription featuring the K3.1 Pro flagship model (3T-class, up to 1M context).
+Moonshot AI's coding subscription included with Kimi Plus membership and above (Free and Go do not include Kimi Code). Tier names changed from the earlier Adagio/Andante/Moderato/Allegretto/Allegro naming; prices line up with the new Plus/Pro/Max/Ultra tiers.
 
 ### Models
 
-| Model ID | Version | Context | Speed | Availability |
-|----------|---------|---------|-------|--------------|
-| `k3.1-pro` | Kimi K3.1 Pro | Up to 1M | Standard | Plus+ |
-| `k3.1-pro-highspeed` | Kimi K3.1 Pro HS | Up to 1M | 2-3x faster | Pro+ |
-| `k3` | Kimi K3 | 256K–1M | Standard | Moderato+ (1M needs Allegretto+) |
-| `k3-256k` | Kimi K3 (256K) | 256K | Standard | Moderato+ |
-| `kimi-for-coding` | K2.8 Preview | 1M | Standard | All members (including free) |
-| `kimi-for-coding-highspeed` | K2.7 Code HS | 256K | 5-6x faster | Allegretto+ |
-
-> Membership tiers renamed (Andante → Plus, Moderato → Plus, Allegretto → Pro); prices unchanged. **New members get a 5-hour rolling window only (no weekly cap)**; legacy members keep weekly refresh. **Extra Usage** pay-as-you-go top-up available (min ¥25, shared web+code wallet).
+| Model | Context | Availability | Notes |
+|-------|---------|--------------|-------|
+| `Kimi K3.1 Pro` | 256K–1M | Plus+ (1M: Pro+) | Flagship reasoning, planning and code review |
+| `Kimi K3.2 Flash` | 1M | Plus+ | High-throughput multimodal model for subagents and daily tasks |
+| `Kimi K3` | 256K–1M | Plus+ (1M: Pro+) | Previous flagship |
+| `K3.1 Pro Highspeed` / `K2.7 Code Highspeed` | 256K–1M | Pro+ | 5–6× faster variants |
 
 ### Plans
 
-| Tier | Price | K3 Access | HighSpeed | 1M Context | Credits |
-|------|-------|-----------|-----------|------------|---------|
-| **Adagio** | Free | No (K2.7 only) | No | No | — |
-| **Andante** | ¥49/mo | No | No | No | 1x |
-| **Moderato** | ¥99/mo | Yes (256K) | No | No | 2x |
-| **Allegretto** | ¥199/mo | Yes (1M) | Yes | Yes | 4x |
-| **Allegro** | ¥699/mo | Yes (1M) | Yes | Yes | 10x |
-| **Ultra (US store)** | $199/mo ($1,908/yr) | Yes (1M) | Yes | Yes | 10x agent credits, 4 concurrent |
+| Tier | Monthly | Annual (monthly equiv.) | Kimi Code Access | Limits |
+|------|---------|-------------------------|------------------|--------|
+| **Free** | ¥0 | — | No | Chat only |
+| **Go** | ¥49/mo | ¥39/mo | No | Chat and agent, no Kimi Code |
+| **Plus** | ¥99/mo | ¥79/mo | Yes | 5-hour rolling + monthly shared pool; 2× agent credits |
+| **Pro** | ¥199/mo | ¥159/mo | Yes, 1M context + Highspeed | 4× agent credits, Goal Mode, dedicated Kimi Claw |
+| **Max** | ¥699/mo | ¥559/mo | Yes | 14× agent credits, 4 parallel agent tasks |
+| **Ultra** | ¥1,399/mo | ¥1,119/mo | Yes | 28× agent credits, 4 parallel tasks, 25 scheduled/widget tasks |
 
 ### Key Features
-- **Agent Swarm** — multi-agent collaboration (Moderato+)
-- **Goal Mode** — autonomous task completion (Allegretto+)
-- **Kimi Claw** — cloud/local AI assistant (Allegretto+)
-- **5-hour + weekly rate limits** (Kimi Code specific)
-- **Shared credit pool** across all Kimi features
+- **No weekly limit** — Kimi Code has a rolling 5-hour limit and a monthly shared credit pool; legacy weekly limits were removed December 24, 2026
+- **Agent Swarm** — multi-agent collaboration (Plus+)
+- **Goal Mode** — autonomous task completion (Pro+)
+- **Kimi Claw** — cloud/local AI assistant (Pro+)
+- **Shared credit pool** across Kimi Code, chat models and agent tasks
 - **BYOK** support for third-party tools
-
----
+- **K3.2 Flash** optimized for high-frequency subagent work

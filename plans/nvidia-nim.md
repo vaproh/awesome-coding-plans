@@ -7,10 +7,10 @@ quotaModel: "Requests"
 bestForTags: ["solo", "api", "light"]
 modelAccess: "Multi-model"
 flags: ["open-source", "byok"]
-updated: "2026-11-13"
+updated: "2026-12-26"
 website: "https://build.nvidia.com"
-models: "nemotron-3.5-super-vl, nemotron-3.5-lightning, deepseek-v4.1-flash, nemotron-3-ultra (rotating)"
-quota: "Completely free; rate limits apply; no credit card required"
+models: "Kimi K3.1 Pro, GLM-5.3-Flash, Step 5 Preview, Inkling 2 Small, plus rotating open models"
+quota: "Completely free; up to 40 rpm; no credit card required"
 bestFor: "Free-tier users wanting open-weight models, free signup, no credit card"
 ---
 
@@ -20,25 +20,25 @@ bestFor: "Free-tier users wanting open-weight models, free signup, no credit car
 
 Free access to open-weight models via NVIDIA's inference platform. No credit card required.
 
-### Models
+### Models (current free endpoints, rotating)
 
 | Model | Type |
 |-------|------|
-| `nemotron-3.5-super-vl` | Vision-language |
-| `nemotron-3.5-lightning` | Fast reasoning |
-| `deepseek-v4.1-flash` | Fast coding |
-| `nemotron-3-ultra` | Flagship reasoning |
-| More rotating open-weight models | build.nvidia.com/models |
+| `kimi-k3.1-pro` | Kimi flagship (3T-class, 1M context) |
+| `glm-5-3-flash` | Zhipu multimodal MoE |
+| `step-5` / Step 5 Preview | StepFun multimodal agent model |
+| `inkling-2-small` | Thinking Machines open model |
+| Other open-weight models | DeepSeek, Qwen, MiniMax, Nemotron and more via catalog |
 
 ### Plans
 
 | Tier | Price | Rate Limit | Notes |
 |------|-------|------------|-------|
-| **Free** | $0 | Rate-limited (exact rpm unpublished) | Unlimited usage, no stability guarantee |
+| **Free** | $0 | Up to 40 requests/min for most models | No per-token billing; no stability guarantee |
 
 ### Key Features
-- **Completely free** — no credit card, no usage limits
+- **Completely free** — no credit card, no per-token billing
 - **Open-weight models only** — no Claude/GPT/Gemini
-- **Rate limited** — request-per-minute caps apply
+- **Rate limited** — up to 40 requests per minute
 - **No SLA** — first-token time can be high, speeds vary
 - **Not sustainable** — free tier may change; not for production use

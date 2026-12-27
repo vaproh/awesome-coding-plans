@@ -1,22 +1,26 @@
-# markdownlint config
-default: true
+# markdownlint-cli2 config
+config:
+  default: true
 
-# Allow inline HTML (for badges, etc.)
-MD033:
-  allowed_elements:
-    - img
-    - br
-    - details
-    - summary
+  # Allow inline HTML (for badges, etc.)
+  MD033:
+    allowed_elements:
+      - img
+      - br
+      - details
+      - summary
 
-# Line length (tables are long)
-MD013:
-  line_length: 120
-  tables: false
+  # Line length (tables are long)
+  MD013:
+    line_length: 120
+    tables: false
 
-# Allow duplicate headings in different sections
-MD024:
-  siblings_only: true
+  # Allow duplicate headings in different sections
+  MD024:
+    siblings_only: true
 
-# Allow bare URLs
-MD034: false
+  # Allow bare URLs
+  MD034: false
+
+  # Preserve compact tables used throughout the catalog
+  MD060: false
