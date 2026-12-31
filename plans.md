@@ -2,7 +2,7 @@
 
 > Individual plan deep-dives. For overview and quick picks, see [README.md](README.md).
 
-Last updated: December 27, 2026
+Last updated: December 31, 2026
 
 Each plan file carries the catalog metadata used by the website: plan type (`Free`, `Paid`, or
 `Freemium`), price range, quota model, model access, best-for tags, and special flags.
@@ -60,6 +60,7 @@ Each plan file carries the catalog metadata used by the website: plan type (`Fre
 | [Synthetic](plans/synthetic.md) | $9-300/mo | 9 open models | Privacy |
 | [Fireworks Fire Pass](plans/fireworks-fire-pass.md) | Closed to new subs | Kimi K3 Fast | Existing passes active |
 | [Augment Code](plans/augment-code.md) | $20-100/mo | Frontier models | Large codebases, up to 50 seats |
+| [BroadNet Inference](plans/broadnet-inference.md) | $60/mo ($15/wk, $1/hr) | 7 open models | Unlimited tokens, priced per session |
 
 ## Pay-as-you-go
 
